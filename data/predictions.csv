@@ -2,7 +2,7 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 426,B.Fernandes,Man Utd,MUN,MID,11.6,6.1,68,0.526,7.0,2.0,0.0,1,100.0,
 411,Haaland,Man City,MCI,FWD,15.8,5.24,95,0.332,7.67,4.0,1.0,1,100.0,
 366,Wirtz,Liverpool,LIV,MID,8.0,4.7,79,0.588,6.33,3.0,1.0,1,100.0,
-480,Gibbs-White,Nott'm Forest,NFO,MID,7.9,4.56,65,0.577,8.0,3.0,0.0,1,100.0,
+480,Gibbs-White,Nott'm Forest,NFO,MID,8.0,4.56,65,0.57,8.0,3.0,0.0,1,100.0,
 4,Gabriel,Arsenal,ARS,DEF,8.2,4.49,80,0.548,4.33,3.0,1.0,1,,
 453,Barnes,Newcastle,NEW,MID,6.4,4.45,77,0.695,8.67,2.0,0.0,1,,
 368,Szoboszlai,Liverpool,LIV,MID,6.9,4.28,52,0.62,4.67,3.0,1.0,1,100.0,
@@ -133,7 +133,7 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 613,Ahoka,Sunderland,SUN,MID,4.4,2.65,21,0.602,3.67,3.0,1.0,1,,
 47,Kamara,Aston Villa,AVL,MID,5.0,2.64,41,0.528,1.33,2.0,0.0,1,100.0,
 106,Thiago,Brentford,BRE,FWD,7.7,2.62,39,0.34,3.0,3.0,0.0,1,100.0,
-254,Robinson,Fulham,FUL,DEF,4.4,2.62,42,0.595,3.0,3.0,1.0,1,100.0,
+254,Robinson,Fulham,FUL,DEF,4.3,2.62,42,0.609,3.0,3.0,1.0,1,100.0,
 566,Silva,Bournemouth,BOU,DEF,5.2,2.61,62,0.502,4.67,5.0,0.0,1,,
 391,Gvardiol,Man City,MCI,DEF,5.5,2.59,58,0.471,4.33,4.0,1.0,1,100.0,
 592,Ouattara,Ipswich Town,IPS,DEF,4.0,2.59,35,0.648,2.0,3.0,1.0,1,,
@@ -187,14 +187,14 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 499,Pedro Porro,Spurs,TOT,DEF,5.3,2.1,30,0.396,1.0,2.0,0.0,1,100.0,
 631,Mbaye,Aston Villa,AVL,MID,6.0,2.09,23,0.348,4.0,2.0,0.0,1,,
 268,King,Fulham,FUL,MID,5.2,2.09,50,0.402,3.0,3.0,1.0,1,75.0,Ankle injury - 75% chance of playing
-188,Torp,Coventry City,COV,MID,5.3,2.08,22,0.392,2.67,3.0,1.0,1,,
+161,Lavia,Chelsea,CHE,MID,5.0,2.08,33,0.416,3.0,5.0,0.0,1,,
 328,Struijk,Brighton,BHA,DEF,4.9,2.08,17,0.424,4.0,3.0,1.0,1,100.0,
 549,Talbi,Sunderland,SUN,MID,5.2,2.08,16,0.4,2.33,3.0,1.0,1,,
-161,Lavia,Chelsea,CHE,MID,5.0,2.08,33,0.416,3.0,5.0,0.0,1,,
 157,Estêvão,Chelsea,CHE,MID,6.3,2.07,29,0.329,5.67,5.0,0.0,1,,
 17,Merino,Arsenal,ARS,MID,5.6,2.07,19,0.37,2.33,3.0,1.0,1,,
-548,Rigg,Sunderland,SUN,MID,4.7,2.06,16,0.438,2.67,3.0,1.0,1,,
 151,Acheampong,Chelsea,CHE,DEF,4.5,2.06,36,0.458,3.67,5.0,0.0,1,100.0,
+188,Torp,Coventry City,COV,MID,5.2,2.06,22,0.396,2.67,3.0,1.0,1,,
+548,Rigg,Sunderland,SUN,MID,4.7,2.06,16,0.438,2.67,3.0,1.0,1,,
 616,Bouaddi,Man City,MCI,MID,5.5,2.04,17,0.371,3.33,4.0,1.0,1,,
 28,Martinez,Chelsea,CHE,GKP,4.9,2.04,30,0.416,3.0,5.0,0.0,1,100.0,
 78,Kroupi.Jr,Bournemouth,BOU,MID,7.3,2.03,11,0.278,1.33,5.0,0.0,1,100.0,
@@ -227,15 +227,15 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 9,Hincapie,Arsenal,ARS,DEF,5.2,1.79,9,0.344,1.33,3.0,1.0,1,100.0,
 335,Stach,Leeds,LEE,MID,5.9,1.78,37,0.302,1.0,4.0,0.0,1,100.0,
 289,Crooks,Hull City,HUL,MID,4.3,1.78,15,0.414,2.0,3.0,1.0,1,100.0,
-123,Hinshelwood,Brighton,BHA,MID,5.9,1.78,30,0.302,1.33,3.0,1.0,1,100.0,
+123,Hinshelwood,Brighton,BHA,MID,5.8,1.78,30,0.307,1.33,3.0,1.0,1,100.0,
 399,Cherki,Man City,MCI,MID,7.5,1.77,56,0.236,0.33,4.0,1.0,1,,
 618,Goretzka,Aston Villa,AVL,MID,5.9,1.75,16,0.297,1.0,2.0,0.0,1,100.0,
 525,Fernandes,Spurs,TOT,MID,5.6,1.75,31,0.312,1.0,2.0,0.0,1,,
 457,J.Murphy,Newcastle,NEW,MID,5.9,1.73,25,0.293,1.0,2.0,0.0,1,,
 557,Tzolis,Arsenal,ARS,MID,6.0,1.72,25,0.287,0.67,3.0,1.0,1,100.0,
-10,White,Arsenal,ARS,DEF,5.3,1.71,50,0.323,2.67,3.0,1.0,1,100.0,
 136,Welbeck,Chelsea,CHE,FWD,5.7,1.71,14,0.3,1.33,5.0,0.0,1,100.0,
 584,Hamer,Coventry City,COV,MID,5.2,1.7,10,0.327,1.0,3.0,1.0,1,,
+10,White,Arsenal,ARS,DEF,5.2,1.7,50,0.327,2.67,3.0,1.0,1,100.0,
 231,Keane,Everton,EVE,DEF,4.7,1.68,8,0.357,1.33,4.0,0.0,1,,
 260,Wilson,Leeds,LEE,MID,6.1,1.68,18,0.275,0.67,4.0,0.0,1,100.0,
 203,Canvot,Crystal Palace,CRY,DEF,4.7,1.66,19,0.353,1.0,3.0,1.0,1,,
@@ -257,7 +257,7 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 75,Christie,Bournemouth,BOU,MID,5.0,1.58,28,0.316,1.0,5.0,0.0,1,100.0,
 280,Coyle,Hull City,HUL,DEF,4.0,1.57,34,0.392,1.0,3.0,1.0,1,100.0,
 640,Flemming,Ipswich Town,IPS,FWD,5.5,1.57,19,0.285,1.0,3.0,1.0,1,,
-569,Gonzalo,Fulham,FUL,FWD,5.7,1.57,27,0.275,0.67,3.0,1.0,1,,
+569,Gonzalo,Fulham,FUL,FWD,5.6,1.57,27,0.28,0.67,3.0,1.0,1,,
 588,Khalaili,Crystal Palace,CRY,DEF,5.0,1.56,24,0.312,0.0,3.0,1.0,1,100.0,
 498,Senesi,Spurs,TOT,DEF,5.6,1.55,14,0.277,0.33,2.0,0.0,1,,
 213,Lerma,Crystal Palace,CRY,MID,4.8,1.54,21,0.321,2.0,3.0,1.0,1,,
@@ -294,25 +294,25 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 104,Onyeka,Coventry City,COV,MID,4.8,1.2,16,0.25,1.0,3.0,1.0,1,100.0,
 120,Svoboda,Brighton,BHA,DEF,5.0,1.2,4,0.24,0.67,3.0,1.0,1,,
 506,Udogie,Spurs,TOT,DEF,4.4,1.16,19,0.264,1.0,2.0,0.0,1,100.0,
-635,Larsson,Fulham,FUL,MID,5.0,1.15,17,0.23,2.67,3.0,1.0,1,75.0,Unspecified injury - 75% chance of playing
 186,Mason-Clark,Coventry City,COV,MID,5.2,1.15,12,0.221,0.67,3.0,1.0,1,100.0,
 471,Milenković,Nott'm Forest,NFO,DEF,5.4,1.15,16,0.213,0.33,3.0,0.0,1,100.0,
+635,Larsson,Fulham,FUL,MID,5.0,1.15,17,0.23,2.67,3.0,1.0,1,75.0,Unspecified injury - 75% chance of playing
 258,Castagne,Fulham,FUL,DEF,4.5,1.13,46,0.251,0.67,3.0,1.0,1,,
 562,Maeda,Ipswich Town,IPS,MID,5.2,1.13,23,0.217,0.33,3.0,1.0,1,,
 144,Gusto,Chelsea,CHE,DEF,4.8,1.12,11,0.233,1.0,5.0,0.0,1,100.0,
 114,Boscagli,Brighton,BHA,DEF,4.5,1.12,51,0.249,0.0,3.0,1.0,1,100.0,
 568,Barco,Chelsea,CHE,MID,5.3,1.1,9,0.208,1.67,5.0,0.0,1,,
 20,Dowman,Arsenal,ARS,MID,5.2,1.07,4,0.206,0.67,3.0,1.0,1,100.0,
-620,Diouf,Brentford,BRE,DEF,4.4,1.06,10,0.241,1.0,3.0,0.0,1,,
 100,Carvalho,Brentford,BRE,MID,5.0,1.06,16,0.212,1.33,3.0,0.0,1,100.0,
+620,Diouf,Brentford,BRE,DEF,4.4,1.06,10,0.241,1.0,3.0,0.0,1,,
 406,Kovačić,Man City,MCI,MID,5.3,1.05,10,0.198,1.0,4.0,1.0,1,75.0,Unspecified injury - 75% chance of playing
-46,Barkley,Aston Villa,AVL,MID,4.9,1.04,18,0.212,0.67,2.0,0.0,1,100.0,
-419,Martinez,Man Utd,MUN,DEF,4.8,1.03,10,0.215,0.33,2.0,0.0,1,75.0,Unspecified injury - 75% chance of playing
 364,Tsimikas,Liverpool,LIV,DEF,4.8,1.03,6,0.215,0.67,3.0,1.0,1,,
-435,Lacey,Man Utd,MUN,MID,4.9,1.01,4,0.206,0.33,2.0,0.0,1,,
+419,Martinez,Man Utd,MUN,DEF,4.8,1.03,10,0.215,0.33,2.0,0.0,1,75.0,Unspecified injury - 75% chance of playing
 585,Herrington,Hull City,HUL,DEF,3.9,1.01,14,0.259,1.33,3.0,1.0,1,,
-649,Maitland-Niles,Everton,EVE,DEF,4.4,1.0,28,0.227,0.67,4.0,0.0,1,,
+435,Lacey,Man Utd,MUN,MID,4.9,1.01,4,0.206,0.33,2.0,0.0,1,,
 224,Nketiah,Crystal Palace,CRY,FWD,5.3,1.0,19,0.189,0.33,3.0,1.0,1,100.0,
+46,Barkley,Aston Villa,AVL,MID,4.8,1.0,18,0.208,0.67,2.0,0.0,1,100.0,
+649,Maitland-Niles,Everton,EVE,DEF,4.4,1.0,28,0.227,0.67,4.0,0.0,1,,
 421,Heaven,Man Utd,MUN,DEF,4.2,0.99,4,0.236,0.67,2.0,0.0,1,100.0,
 209,Johnson,Everton,EVE,MID,5.7,0.98,17,0.172,0.33,4.0,0.0,1,,
 458,Joelinton,Newcastle,NEW,MID,5.4,0.97,7,0.18,0.33,2.0,0.0,1,100.0,
@@ -322,8 +322,8 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 634,Fernandez-Pardo,Newcastle,NEW,FWD,5.8,0.94,9,0.162,0.33,2.0,0.0,1,100.0,
 310,Matusiwa,Ipswich Town,IPS,MID,4.9,0.93,8,0.19,0.67,3.0,1.0,1,100.0,
 482,Hudson-Odoi,Nott'm Forest,NFO,MID,5.7,0.92,5,0.161,0.33,3.0,0.0,1,100.0,
-145,Fofana,Chelsea,CHE,DEF,5.0,0.91,21,0.182,-0.33,5.0,0.0,1,100.0,
 329,Rodon,Leeds,LEE,DEF,4.2,0.91,10,0.217,0.33,4.0,0.0,1,100.0,
+145,Fofana,Chelsea,CHE,DEF,5.0,0.91,21,0.182,-0.33,5.0,0.0,1,100.0,
 130,Wieffer,Brighton,BHA,DEF,4.8,0.9,9,0.188,0.33,3.0,1.0,1,100.0,
 418,Maguire,Man Utd,MUN,DEF,4.5,0.88,20,0.196,0.33,2.0,0.0,1,50.0,Unspecified injury - 50% chance of playing
 71,Cook,Bournemouth,BOU,MID,4.8,0.87,21,0.181,0.33,5.0,0.0,1,,
@@ -337,9 +337,9 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 600,Osman,Brighton,BHA,MID,4.9,0.72,5,0.147,0.33,3.0,1.0,1,,
 229,Tarkowski,Everton,EVE,DEF,6.1,0.72,52,0.118,0.0,4.0,0.0,1,100.0,
 493,Kalimuendo,Nott'm Forest,NFO,FWD,5.3,0.69,5,0.13,0.33,3.0,0.0,1,,
+595,Gozo,Crystal Palace,CRY,MID,4.8,0.66,3,0.138,0.33,3.0,1.0,1,,
 243,Alcaraz,Everton,EVE,MID,4.8,0.66,6,0.138,0.67,4.0,0.0,1,,
 478,Netz,Nott'm Forest,NFO,DEF,4.4,0.66,6,0.15,0.33,3.0,0.0,1,,
-595,Gozo,Crystal Palace,CRY,MID,4.8,0.66,3,0.138,0.33,3.0,1.0,1,,
 327,Bijol,Leeds,LEE,DEF,4.9,0.65,22,0.133,0.33,4.0,0.0,1,,
 164,Quenda,Chelsea,CHE,MID,5.2,0.65,10,0.125,0.33,5.0,0.0,1,100.0,
 646,Fofana,Sunderland,SUN,MID,5.3,0.64,6,0.121,0.33,3.0,1.0,1,,
@@ -353,11 +353,12 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 559,Bamba,Newcastle,NEW,MID,4.7,0.51,5,0.109,0.67,2.0,0.0,1,,
 212,Hughes,Crystal Palace,CRY,MID,4.2,0.51,5,0.121,0.33,3.0,1.0,1,,
 645,Mouzakitis,Hull City,HUL,MID,5.0,0.48,2,0.096,0.33,3.0,1.0,1,,
-576,Stroud,Hull City,HUL,MID,4.9,0.47,24,0.096,1.0,3.0,1.0,1,25.0,Calf injury - 25% chance of playing
 612,Methalie,Sunderland,SUN,DEF,4.5,0.47,1,0.104,0.33,3.0,1.0,1,100.0,
+576,Stroud,Hull City,HUL,MID,4.9,0.47,24,0.096,1.0,3.0,1.0,1,25.0,Calf injury - 25% chance of playing
 303,Kipré,Ipswich Town,IPS,DEF,3.8,0.46,1,0.121,0.33,3.0,1.0,1,,
 668,Tutierov,Sunderland,SUN,MID,4.6,0.43,3,0.093,0.33,3.0,1.0,1,,
 550,Jocelin.T,Sunderland,SUN,MID,4.9,0.42,2,0.086,0.33,3.0,1.0,1,,
+367,Gakpo,Liverpool,LIV,MID,7.0,0.42,40,0.06,0.0,3.0,1.0,1,50.0,Calf injury - 50% chance of playing
 93,Schuster,Brentford,BRE,DEF,4.3,0.41,22,0.095,0.0,3.0,0.0,1,100.0,
 552,Brobbey,Sunderland,SUN,FWD,5.6,0.39,32,0.07,0.0,3.0,1.0,1,50.0,Muscular injury - 50% chance of playing
 285,McNair,Hull City,HUL,DEF,3.9,0.39,2,0.1,0.33,3.0,1.0,1,100.0,
@@ -385,8 +386,8 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 508,Davies,Spurs,TOT,DEF,3.9,0.13,8,0.033,0.0,2.0,0.0,1,,
 158,Gittens,Chelsea,CHE,MID,5.8,0.12,0,0.021,0.0,5.0,0.0,1,100.0,
 370,Chiesa,Liverpool,LIV,MID,5.3,0.11,1,0.021,0.0,3.0,1.0,1,100.0,
-351,Mamardashvili,Liverpool,LIV,GKP,4.8,0.1,0,0.021,0.0,3.0,1.0,1,,
 35,Bogarde,Aston Villa,AVL,MID,4.8,0.1,1,0.021,0.0,2.0,0.0,1,,
+351,Mamardashvili,Liverpool,LIV,GKP,4.8,0.1,0,0.021,0.0,3.0,1.0,1,,
 442,Pope,Newcastle,NEW,GKP,4.8,0.1,0,0.021,0.0,2.0,0.0,1,,
 648,Bahoya,Leeds,LEE,MID,4.8,0.1,3,0.021,0.0,4.0,0.0,1,100.0,
 3,Meslier,Arsenal,ARS,GKP,4.9,0.1,0,0.02,0.0,3.0,1.0,1,,
@@ -423,23 +424,23 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 92,Ji-soo,Brentford,BRE,DEF,4.4,0.07,0,0.016,0.0,3.0,0.0,1,,
 63,Milosavljević,Bournemouth,BOU,DEF,4.9,0.07,0,0.014,0.0,5.0,0.0,1,100.0,
 312,Taylor,Ipswich Town,IPS,MID,4.4,0.06,0,0.014,0.0,3.0,1.0,1,100.0,
-355,Davies,Liverpool,LIV,GKP,4.0,0.06,0,0.015,0.0,3.0,1.0,1,,
 352,Woodman,Liverpool,LIV,GKP,3.9,0.06,0,0.015,0.0,3.0,1.0,1,,
+355,Davies,Liverpool,LIV,GKP,4.0,0.06,0,0.015,0.0,3.0,1.0,1,,
 361,Lucky,Liverpool,LIV,DEF,3.9,0.06,0,0.015,0.0,3.0,1.0,1,,
 382,Danns,Liverpool,LIV,FWD,4.5,0.06,0,0.013,0.0,3.0,1.0,1,100.0,
 395,Lewis,Man City,MCI,DEF,4.3,0.06,2,0.014,0.0,4.0,1.0,1,,
 661,Balcombe,Brentford,BRE,GKP,4.0,0.06,0,0.015,0.0,3.0,0.0,1,,
+660,Fredrick,Brentford,BRE,DEF,4.0,0.06,0,0.015,0.0,3.0,0.0,1,,
 659,Miley,Newcastle,NEW,MID,4.5,0.06,0,0.013,0.0,2.0,0.0,1,,
 673,Browne,Sunderland,SUN,MID,4.5,0.06,0,0.013,0.0,3.0,1.0,1,,
 657,Nunes,Brentford,BRE,MID,4.5,0.06,0,0.013,0.0,3.0,0.0,1,,
 651,J.Angulo,Sunderland,SUN,FWD,4.4,0.06,1,0.014,0.0,3.0,1.0,1,,
 664,Salia,Newcastle,NEW,FWD,4.5,0.06,0,0.013,0.0,2.0,0.0,1,,
 663,Pivas,Newcastle,NEW,DEF,4.0,0.06,0,0.015,0.0,2.0,0.0,1,,
-660,Fredrick,Brentford,BRE,DEF,4.0,0.06,0,0.015,0.0,3.0,0.0,1,,
 679,McDonnell,Nott'm Forest,NFO,MID,4.5,0.06,0,0.013,0.0,3.0,0.0,1,,
+671,Gunter,Spurs,TOT,GKP,4.0,0.06,0,0.015,0.0,2.0,0.0,1,,
 667,Wright,Aston Villa,AVL,GKP,4.0,0.06,0,0.015,0.0,2.0,0.0,1,,
 666,Thompson,Newcastle,NEW,MID,4.5,0.06,0,0.013,0.0,2.0,0.0,1,,
-671,Gunter,Spurs,TOT,GKP,4.0,0.06,0,0.015,0.0,2.0,0.0,1,,
 674,Kaiser,Fulham,FUL,GKP,4.0,0.06,0,0.015,0.0,3.0,1.0,1,,
 675,Proctor,Sunderland,SUN,MID,4.5,0.06,0,0.013,0.0,3.0,1.0,1,,
 677,Jones,Sunderland,SUN,DEF,4.0,0.06,0,0.015,0.0,3.0,1.0,1,,
@@ -478,62 +479,62 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 524,Olusesi,Spurs,TOT,MID,4.3,0.06,0,0.014,0.0,2.0,0.0,1,,
 134,Oriola,Brighton,BHA,MID,4.3,0.06,0,0.014,0.0,3.0,1.0,1,,
 228,King,Everton,EVE,GKP,4.4,0.05,0,0.011,0.0,4.0,0.0,1,,
-621,McAidoo,Man City,MCI,MID,4.3,0.05,2,0.012,0.0,4.0,1.0,1,,
-386,Bettinelli,Man City,MCI,GKP,4.4,0.05,0,0.011,0.0,4.0,1.0,1,,
 396,Vitor Reis,Man City,MCI,DEF,4.4,0.05,1,0.011,0.0,4.0,1.0,1,,
+386,Bettinelli,Man City,MCI,GKP,4.4,0.05,0,0.011,0.0,4.0,1.0,1,,
 577,Tomiyasu,Crystal Palace,CRY,DEF,4.3,0.05,3,0.012,0.0,3.0,1.0,1,50.0,Calf injury - 50% chance of playing
+621,McAidoo,Man City,MCI,MID,4.3,0.05,2,0.012,0.0,4.0,1.0,1,,
 629,Zetterer,Leeds,LEE,GKP,4.0,0.04,0,0.01,0.0,4.0,0.0,1,,
-604,Cresswell,Leeds,LEE,MID,4.4,0.04,0,0.009,0.0,4.0,0.0,1,,
 297,Gyabi,Hull City,HUL,MID,4.4,0.04,0,0.009,0.0,3.0,1.0,1,75.0,Thigh injury - 75% chance of playing
 622,Braithwaite,Man City,MCI,DEF,3.9,0.04,1,0.01,0.0,4.0,1.0,1,,
+604,Cresswell,Leeds,LEE,MID,4.4,0.04,0,0.009,0.0,4.0,0.0,1,,
 603,Lienou,Leeds,LEE,DEF,4.0,0.04,0,0.01,0.0,4.0,0.0,1,,
-654,Graham,Everton,EVE,MID,4.4,0.04,0,0.009,0.0,4.0,0.0,1,,
 615,Di Gregorio,Bournemouth,BOU,GKP,4.5,0.04,0,0.009,0.0,5.0,0.0,1,,
 676,G. Pickford,Everton,EVE,GKP,4.0,0.04,0,0.01,0.0,4.0,0.0,1,,
 653,Samba,Man City,MCI,MID,4.4,0.04,0,0.009,0.0,4.0,1.0,1,,
+654,Graham,Everton,EVE,MID,4.4,0.04,0,0.009,0.0,4.0,0.0,1,,
 625,Cairns,Leeds,LEE,GKP,4.0,0.04,0,0.01,0.0,4.0,0.0,1,,
 669,Sharman-Lowe,Chelsea,CHE,GKP,3.9,0.03,0,0.008,0.0,5.0,0.0,1,,
 58,Forster,Bournemouth,BOU,GKP,3.9,0.03,0,0.008,0.0,5.0,0.0,1,,
 169,Mheuka,Chelsea,CHE,FWD,4.5,0.03,0,0.007,0.0,5.0,0.0,1,,
 137,Tzimas,Brighton,BHA,FWD,5.4,0.03,0,0.006,0.0,3.0,1.0,1,25.0,Lack of match fitness - 25% chance of playing
-66,Soler,Bournemouth,BOU,DEF,4.0,0.03,1,0.008,0.0,5.0,0.0,1,100.0,
 662,Nicoll-Jazuli,Chelsea,CHE,MID,4.5,0.03,1,0.007,0.0,5.0,0.0,1,,
+66,Soler,Bournemouth,BOU,DEF,4.0,0.03,1,0.008,0.0,5.0,0.0,1,100.0,
 670,Subuloye,Chelsea,CHE,DEF,4.0,0.03,0,0.008,0.0,5.0,0.0,1,,
-348,Piroe,Leeds,LEE,FWD,5.0,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined West Ham United on loan for the rest of the season
-342,Harrison,Leeds,LEE,MID,5.0,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined New England Revolution permanently
 343,James,Leeds,LEE,MID,4.9,0.0,6,0.0,0.33,4.0,0.0,1,0.0,Hamstring injury - Unknown return date
+342,Harrison,Leeds,LEE,MID,5.0,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined New England Revolution permanently
 135,Yohanna,Brighton,BHA,MID,4.7,0.0,1,0.0,0.0,3.0,1.0,1,0.0,Unspecified injury - Unknown return date
 133,Watson,Brighton,BHA,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Leicester City on loan for the rest of the season
+132,Howell,Brighton,BHA,MID,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Leicester City on loan for the rest of the season
+140,Sánchez,Chelsea,CHE,GKP,4.9,0.0,2,0.0,0.0,5.0,0.0,1,0.0,Has joined Como on loan for the rest of the season
 141,Jörgensen,Chelsea,CHE,GKP,5.0,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined RC Strasbourg on loan for the rest of the season
-139,Ferguson,Brighton,BHA,FWD,4.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Ankle injury - Unknown return date
 639,Andrés,Brighton,BHA,MID,5.5,0.0,30,0.0,3.0,3.0,1.0,1,0.0,Suspended until 20 Dec
 65,J.Araujo,Bournemouth,BOU,DEF,4.4,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Thigh injury - Unknown return date
-627,Barcola,Liverpool,LIV,MID,8.1,0.0,37,0.0,2.33,3.0,1.0,1,0.0,Suspended until 19 Dec
-140,Sánchez,Chelsea,CHE,GKP,4.9,0.0,2,0.0,0.0,5.0,0.0,1,0.0,Has joined Como on loan for the rest of the season
+139,Ferguson,Brighton,BHA,FWD,4.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Ankle injury - Unknown return date
+150,M.Sarr,Chelsea,CHE,DEF,4.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Real Sociedad on loan for the rest of the season
 340,Gelhardt,Hull City,HUL,MID,5.0,0.0,13,0.0,0.0,3.0,1.0,1,0.0,Thigh injury - Expected back 14 Dec
 341,Gnonto,Leeds,LEE,MID,5.0,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined ACF Fiorentina on loan for the rest of the season
 276,Lo-Tutala,Hull City,HUL,GKP,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Colchester United on loan for the rest of the season
 532,Ballard,Sunderland,SUN,DEF,4.7,0.0,14,0.0,0.0,3.0,1.0,1,0.0,Hamstring injury - Unknown return date
 537,Seelt,Sunderland,SUN,DEF,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Swansea City on loan for the rest of the season
 538,Hjelde,Sunderland,SUN,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined KV Mechelen on loan for the rest of the season
+80,Enes Ünal,Bournemouth,BOU,FWD,5.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Getafe permanently
 540,Masuaku,Sunderland,SUN,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Konyaspor permanently
-84,Collins,Brentford,BRE,DEF,5.4,0.0,11,0.0,0.0,3.0,0.0,1,0.0,Knee injury - Expected back 12 Dec
 541,Meunier,Sunderland,SUN,DEF,4.4,0.0,24,0.0,-1.0,3.0,1.0,1,0.0,Suspended until 20 Dec
-542,E.Le Fée,Sunderland,SUN,MID,5.6,0.0,50,0.0,0.33,3.0,1.0,1,0.0,Knee injury - Expected back 13 Dec
-517,Odobert,Spurs,TOT,MID,5.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Knee injury - Unknown return date
 514,Tel,Spurs,TOT,MID,5.6,0.0,24,0.0,0.0,2.0,0.0,1,0.0,Ankle injury - Unknown return date
+542,E.Le Fée,Sunderland,SUN,MID,5.6,0.0,50,0.0,0.33,3.0,1.0,1,0.0,Knee injury - Expected back 13 Dec
+518,P.M.Sarr,Spurs,TOT,MID,4.9,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Juventus on loan for the rest of the season
 523,Moore,Spurs,TOT,MID,5.0,0.0,3,0.0,0.0,2.0,0.0,1,0.0,Has joined FC Köln on loan for the rest of the season
 527,Richarlison,Spurs,TOT,FWD,5.9,0.0,2,0.0,0.0,2.0,0.0,1,0.0,not included in squad.
+517,Odobert,Spurs,TOT,MID,5.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Knee injury - Unknown return date
 528,Scarlett,Spurs,TOT,FWD,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Leyton Orient permanently
-518,P.M.Sarr,Spurs,TOT,MID,4.9,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Juventus on loan for the rest of the season
 530,Patterson,Sunderland,SUN,GKP,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Wrexham permanently
-507,Phillips,Spurs,TOT,DEF,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Middlesbrough permanently
 511,Souza,Spurs,TOT,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined FC Porto on loan for the rest of the season
+507,Phillips,Spurs,TOT,DEF,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Middlesbrough permanently
 513,Xavi,Spurs,TOT,MID,5.9,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Knee injury - Unknown return date
-23,Fábio Vieira,Arsenal,ARS,MID,5.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Hamburger SV permanently
+348,Piroe,Leeds,LEE,FWD,5.0,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined West Ham United on loan for the rest of the season
 76,Tóth.A,Bournemouth,BOU,MID,4.8,0.0,2,0.0,0.0,5.0,0.0,1,0.0,Hamstring injury - Unknown return date
-80,Enes Ünal,Bournemouth,BOU,FWD,5.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Getafe permanently
-150,M.Sarr,Chelsea,CHE,DEF,4.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Real Sociedad on loan for the rest of the season
+627,Barcola,Liverpool,LIV,MID,8.1,0.0,37,0.0,2.33,3.0,1.0,1,0.0,Suspended until 19 Dec
+84,Collins,Brentford,BRE,DEF,5.4,0.0,11,0.0,0.0,3.0,0.0,1,0.0,Knee injury - Expected back 12 Dec
 89,Henry,Brentford,BRE,DEF,4.3,0.0,1,0.0,0.0,3.0,0.0,1,0.0,Hip injury - Unknown return date
 90,Hickey,Brentford,BRE,DEF,4.4,0.0,9,0.0,0.0,3.0,0.0,1,0.0,Hamstring injury - Expected back 12 Dec
 12,Saka,Arsenal,ARS,MID,9.4,0.0,37,0.0,0.0,3.0,1.0,1,0.0,Thigh injury - Expected back 20 Dec
@@ -545,12 +546,10 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 108,Wilson,Brentford,BRE,FWD,5.3,0.0,20,0.0,4.0,3.0,0.0,1,0.0,Ankle injury - Expected back 12 Dec
 116,Dunk,Brighton,BHA,DEF,4.5,0.0,42,0.0,0.0,3.0,1.0,1,0.0,Unspecified injury - Unknown return date
 142,James,Chelsea,CHE,DEF,5.2,0.0,3,0.0,0.0,5.0,0.0,1,0.0,Knee injury - Unknown return date
-143,Chalobah,Chelsea,CHE,DEF,5.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Como permanently
 118,Igor,Brighton,BHA,DEF,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Burnley permanently
-132,Howell,Brighton,BHA,MID,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Leicester City on loan for the rest of the season
-148,Hato,Chelsea,CHE,DEF,4.4,0.0,25,0.0,0.0,5.0,0.0,1,0.0,Back injury - Unknown return date
+143,Chalobah,Chelsea,CHE,DEF,5.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Como permanently
 146,B.Badiashile,Chelsea,CHE,DEF,4.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined Napoli on loan for the rest of the season
-264,Bobb,Fulham,FUL,MID,5.5,0.0,41,0.0,0.0,3.0,1.0,1,0.0,Groin injury - Expected back 16 Jan
+148,Hato,Chelsea,CHE,DEF,4.4,0.0,25,0.0,0.0,5.0,0.0,1,0.0,Back injury - Unknown return date
 487,Dominguez,Nott'm Forest,NFO,MID,4.7,0.0,4,0.0,0.0,3.0,0.0,1,0.0,Muscular injury - Expected back 30 Dec
 486,McAtee,Nott'm Forest,NFO,MID,5.5,0.0,35,0.0,1.33,3.0,0.0,1,0.0,Hamstring injury - Expected back 2 Jan
 485,Bakwa,Nott'm Forest,NFO,MID,5.5,0.0,0,0.0,0.0,3.0,0.0,1,0.0,Has joined Lille on loan for the rest of the season
@@ -569,36 +568,38 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 24,Nelson,Arsenal,ARS,MID,5.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,has departed the club as a free agent.
 235,Aznou,Everton,EVE,DEF,4.0,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined Malaga on loan for the rest of the season
 234,Patterson,Everton,EVE,DEF,4.5,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined Torino permanently
-546,Adingra,Sunderland,SUN,MID,4.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Ajax on loan for the rest of the season
+23,Fábio Vieira,Arsenal,ARS,MID,5.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Hamburger SV permanently
+544,Xhaka,Sunderland,SUN,MID,5.2,0.0,33,0.0,0.0,3.0,1.0,1,0.0,Calf injury - Unknown return date
+264,Bobb,Fulham,FUL,MID,5.5,0.0,41,0.0,0.0,3.0,1.0,1,0.0,Groin injury - Expected back 16 Jan
 27,G.Jesus,Arsenal,ARS,FWD,5.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined FC Barcelona permanently
 275,Cartwright,Hull City,HUL,GKP,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Grimsby Town on loan for the rest of the season
 240,Iroegbunam,Hull City,HUL,MID,5.0,0.0,24,0.0,0.0,3.0,1.0,1,0.0,Hamstring injury - Unknown return date
-200,Lacroix,Chelsea,CHE,DEF,5.8,0.0,24,0.0,0.0,5.0,0.0,1,0.0,Hamstring injury - Unknown return date
+191,Borges Rodrigues,Coventry City,COV,MID,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Burton Albion on loan for the rest of the season
 192,Andrews,Coventry City,COV,MID,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Oxford United on loan for the rest of the season
 193,Wright,Coventry City,COV,FWD,5.3,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Lack of match fitness - Unknown return date
 196,Markelo,Coventry City,COV,FWD,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Shabab Al-Ahli Dubai permanently
-197,Bassette,Coventry City,COV,FWD,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined KVC Westerlo on loan for the rest of the season
+200,Lacroix,Chelsea,CHE,DEF,5.8,0.0,24,0.0,0.0,5.0,0.0,1,0.0,Hamstring injury - Unknown return date
 205,Sosa,Crystal Palace,CRY,DEF,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined FC Cologne on loan for the rest of the season
 206,Chadi Riad,Crystal Palace,CRY,DEF,4.3,0.0,1,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Unknown return date
 208,Sarr,Crystal Palace,CRY,MID,6.2,0.0,2,0.0,0.0,3.0,1.0,1,0.0,Groin injury - Expected back 13 Dec
-191,Borges Rodrigues,Coventry City,COV,MID,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Burton Albion on loan for the rest of the season
-296,Akintola,Hull City,HUL,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Omonoia FC permanently
 466,Neave,Newcastle,NEW,FWD,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Wolves on loan for the rest of the season
 463,Woltemade,Newcastle,NEW,FWD,5.9,0.0,4,0.0,0.0,2.0,0.0,1,0.0,Has joined Juventus on loan for the rest of the season
 451,A.Murphy,Newcastle,NEW,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined FC Kaiserslautern on loan for the rest of the season
+477,Abbott,Nott'm Forest,NFO,DEF,4.0,0.0,0,0.0,0.0,3.0,0.0,1,0.0,Has joined Southampton on loan for the rest of the season
+30,Digne,Aston Villa,AVL,DEF,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Paris Saint-Germain permanently
 554,Van Oevelen,Ipswich Town,IPS,GKP,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Valencia on loan for the rest of the season
+298,Destan,Hull City,HUL,FWD,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Konyaspor permanently
+296,Akintola,Hull City,HUL,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Omonoia FC permanently
+174,Kitching,Coventry City,COV,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Sheffield United on loan for the rest of the season
+18,Martinelli,Arsenal,ARS,MID,6.3,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Al Hilal permanently
+59,Dennis,Bournemouth,BOU,GKP,4.0,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined MK Dons permanently
+180,Woolfenden,Coventry City,COV,DEF,3.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Unknown return date
+593,Dedić,Newcastle,NEW,DEF,4.3,0.0,30,0.0,0.33,2.0,0.0,1,0.0,Suspended until 19 Dec
+163,D.Essugo,Chelsea,CHE,MID,4.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined RC Strasbourg on loan for the rest of the season
 171,Dovin,Coventry City,COV,GKP,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,not included in squad.
 299,Burstow,Hull City,HUL,FWD,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
-298,Destan,Hull City,HUL,FWD,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Konyaspor permanently
-18,Martinelli,Arsenal,ARS,MID,6.3,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Al Hilal permanently
-174,Kitching,Coventry City,COV,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Sheffield United on loan for the rest of the season
-180,Woolfenden,Coventry City,COV,DEF,3.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Unknown return date
-59,Dennis,Bournemouth,BOU,GKP,4.0,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined MK Dons permanently
-163,D.Essugo,Chelsea,CHE,MID,4.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined RC Strasbourg on loan for the rest of the season
-593,Dedić,Newcastle,NEW,DEF,4.3,0.0,30,0.0,0.33,2.0,0.0,1,0.0,Suspended until 19 Dec
 168,Marc Guiu,Chelsea,CHE,FWD,5.0,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Has joined RB Leipzig permanently
-30,Digne,Aston Villa,AVL,DEF,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Paris Saint-Germain permanently
-165,João Pedro,Chelsea,CHE,FWD,7.5,0.0,47,0.0,0.0,5.0,0.0,1,0.0,Thigh injury - Unknown return date
+546,Adingra,Sunderland,SUN,MID,4.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Ajax on loan for the rest of the season
 547,Mundle,Sunderland,SUN,MID,4.8,0.0,1,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Unknown return date
 55,Watkins,Aston Villa,AVL,FWD,7.8,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Al Hilal permanently
 248,Beto,Everton,EVE,FWD,5.4,0.0,2,0.0,0.0,4.0,0.0,1,0.0,Has joined Fiorentina permanently
@@ -609,12 +610,10 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 262,Smith Rowe,Fulham,FUL,MID,5.2,0.0,3,0.0,0.0,3.0,1.0,1,0.0,Hip injury - Expected back 12 Dec
 470,Morato,Nott'm Forest,NFO,DEF,5.0,0.0,0,0.0,0.0,3.0,0.0,1,0.0,Has joined West Ham on loan for the rest of the season
 475,Savona,Nott'm Forest,NFO,DEF,4.5,0.0,0,0.0,0.0,3.0,0.0,1,0.0,Knee injury - Unknown return date
-477,Abbott,Nott'm Forest,NFO,DEF,4.0,0.0,0,0.0,0.0,3.0,0.0,1,0.0,Has joined Southampton on loan for the rest of the season
+197,Bassette,Coventry City,COV,FWD,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined KVC Westerlo on loan for the rest of the season
 556,Targett,Hull City,HUL,DEF,3.9,0.0,1,0.0,0.0,3.0,1.0,1,0.0,Ankle injury - Unknown return date
 561,Anselmino,Chelsea,CHE,DEF,4.5,0.0,0,0.0,0.0,5.0,0.0,1,0.0,Thigh injury - Unknown return date
 563,Morita,Hull City,HUL,MID,4.9,0.0,5,0.0,0.0,3.0,1.0,1,0.0,Groin injury - Unknown return date
-544,Xhaka,Sunderland,SUN,MID,5.2,0.0,33,0.0,0.0,3.0,1.0,1,0.0,Calf injury - Unknown return date
-44,Bailey,Aston Villa,AVL,MID,5.4,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Olympiakos permanently
 439,Šeško,Man Utd,MUN,FWD,6.8,0.0,8,0.0,0.0,2.0,0.0,1,0.0,Shin injury - Unknown return date
 436,Collyer,Man Utd,MUN,MID,5.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined West Brom permanently
 283,Jacob,Hull City,HUL,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Newport County on loan until January
@@ -629,24 +628,24 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 215,Devenny,Crystal Palace,CRY,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Stoke City permanently
 21,Nørgaard,Everton,EVE,MID,4.8,0.0,1,0.0,0.0,4.0,0.0,1,0.0,Achilles injury - Unknown return date
 578,Mudryk,Spurs,TOT,MID,5.2,0.0,1,0.0,0.0,2.0,0.0,1,0.0,Ankle injury - Unknown return date
-441,Obi,Man Utd,MUN,FWD,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Willem II on loan for the rest of the season
+165,João Pedro,Chelsea,CHE,FWD,7.5,0.0,47,0.0,0.0,5.0,0.0,1,0.0,Thigh injury - Unknown return date
+425,Fredricson,Man Utd,MUN,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Lausanne-Sport permanently
 602,Humphreys,Ipswich Town,IPS,MID,4.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Huddersfield Town on loan for the rest of the season
+596,Ruggeri,Aston Villa,AVL,DEF,4.3,0.0,6,0.0,0.0,2.0,0.0,1,0.0,Hamstring injury - Expected back 13 Dec
 605,Yalcouyé,Brighton,BHA,MID,4.3,0.0,25,0.0,0.0,3.0,1.0,1,0.0,Unspecified injury - Unknown return date
 607,Lynch,Aston Villa,AVL,MID,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Oxford United on loan until January
 181,Brau,Coventry City,COV,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Academico de Viseu on loan for the rest of the season
-182,Amenda,Coventry City,COV,DEF,3.9,0.0,4,0.0,0.0,3.0,1.0,1,0.0,Calf injury - Unknown return date
+182,Amenda,Coventry City,COV,DEF,3.8,0.0,4,0.0,0.0,3.0,1.0,1,0.0,Calf injury - Unknown return date
 187,Eccles,Coventry City,COV,MID,4.7,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Ankle injury - Unknown return date
-19,Zubimendi,Arsenal,ARS,MID,5.2,0.0,7,0.0,0.0,3.0,1.0,1,0.0,Hamstring injury - Expected back 13 Dec
+420,Yoro,Man Utd,MUN,DEF,4.8,0.0,12,0.0,1.0,2.0,0.0,1,0.0,Hamstring injury - Unknown return date
 433,Ugarte,Man Utd,MUN,MID,5.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Knee injury - Unknown return date
-624,Cozier-Duberry,Brighton,BHA,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Middlesbrough on loan for the rest of the season
 573,Sanchez,Bournemouth,BOU,DEF,4.3,0.0,1,0.0,0.0,5.0,0.0,1,0.0,Ankle injury - Unknown return date
-425,Fredricson,Man Utd,MUN,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Lausanne-Sport permanently
 609,Shahar,Newcastle,NEW,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,has joined Arouca on loan for the rest of the seaon.
+624,Cozier-Duberry,Brighton,BHA,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Middlesbrough on loan for the rest of the season
 610,De Fougerolles,Fulham,FUL,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.
 619,Palacios,Ipswich Town,IPS,MID,5.0,0.0,34,0.0,1.33,3.0,1.0,1,0.0,Hamstring injury - Unknown return date
-596,Ruggeri,Aston Villa,AVL,DEF,4.3,0.0,6,0.0,0.0,2.0,0.0,1,0.0,Hamstring injury - Expected back 13 Dec
-420,Yoro,Man Utd,MUN,DEF,4.8,0.0,12,0.0,1.0,2.0,0.0,1,0.0,Hamstring injury - Unknown return date
-403,Sávio,Spurs,TOT,MID,6.4,0.0,11,0.0,0.0,2.0,0.0,1,0.0,Hamstring injury - Unknown return date
+44,Bailey,Aston Villa,AVL,MID,5.4,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Olympiakos permanently
+441,Obi,Man Utd,MUN,FWD,4.5,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Willem II on loan for the rest of the season
 307,Johnson,Ipswich Town,IPS,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Stoke City on loan for the rest of the season
 322,Al-Hamadi,Ipswich Town,IPS,FWD,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Sheffield Wednesday on loan for the rest of the season
 319,Szmodics,Ipswich Town,IPS,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Derby County on loan for the rest of the season
@@ -655,26 +654,27 @@ player,player_name,team_name,team_short,pos,price,pred,season_pts,value,form,fix
 311,Burns,Ipswich Town,IPS,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Leicester City permanently
 333,Bornauw,Leeds,LEE,DEF,4.5,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined Hamburg SV on loan for the rest of the season
 326,Perri,Leeds,LEE,GKP,4.5,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Has joined Torino on loan for the rest of the season
+19,Zubimendi,Arsenal,ARS,MID,5.2,0.0,7,0.0,0.0,3.0,1.0,1,0.0,Hamstring injury - Expected back 13 Dec
 383,Elliott,Liverpool,LIV,MID,5.4,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Valencia on loan for the rest of the season
-408,Phillips,Man City,MCI,MID,5.0,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Sheffield United on loan for the rest of the season
+403,Sávio,Spurs,TOT,MID,6.4,0.0,11,0.0,0.0,2.0,0.0,1,0.0,Hamstring injury - Unknown return date
 404,Reijnders,Man City,MCI,MID,6.0,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Al Qadsiah permanently
 409,Mukasa,Man City,MCI,MID,4.5,0.0,0,0.0,0.0,4.0,1.0,1,0.0,has joined West Ham on loan for the rest of the seaon.
 410,Monga,Man City,MCI,MID,4.9,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Swansea City on loan for the rest of the season
-349,Mateo Joseph,Leeds,LEE,FWD,4.4,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Knee injury - Unknown return date
 407,Echeverri,Man City,MCI,MID,4.9,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Benfica on loan for the rest of the season
-38,A.García,Aston Villa,AVL,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Getafe on loan for the rest of the season
+408,Phillips,Man City,MCI,MID,5.0,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Sheffield United on loan for the rest of the season
 376,Bajcetic,Liverpool,LIV,MID,5.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Celta Vigo permanently
 373,C.Jones,Liverpool,LIV,MID,5.5,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined Internazionale permanently
 372,Mac Allister,Liverpool,LIV,MID,5.4,0.0,37,0.0,2.33,3.0,1.0,1,0.0,Suspended until 19 Dec
 402,Rodrigo,Man City,MCI,MID,6.5,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Barcelona permanently
 394,Alleyne,Man City,MCI,DEF,5.0,0.0,0,0.0,0.0,4.0,1.0,1,0.0,Has joined Burnley on loan for the rest of the season
 39,Nedeljkovic,Aston Villa,AVL,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Rangers on loan for the rest of the season
-380,Ekitiké,Liverpool,LIV,FWD,7.4,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Achilles injury - Unknown return date
+349,Mateo Joseph,Leeds,LEE,FWD,4.4,0.0,0,0.0,0.0,4.0,0.0,1,0.0,Knee injury - Unknown return date
+38,A.García,Aston Villa,AVL,DEF,4.0,0.0,0,0.0,0.0,2.0,0.0,1,0.0,Has joined Getafe on loan for the rest of the season
 354,Jaros,Liverpool,LIV,GKP,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Unknown return date
 353,Pecsi,Liverpool,LIV,GKP,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined TSV Hartberg on loan for the rest of the season
 371,Gravenberch,Liverpool,LIV,MID,5.8,0.0,11,0.0,0.0,3.0,1.0,1,0.0,Foot injury - Unknown return date
-367,Gakpo,Liverpool,LIV,MID,7.0,0.0,40,0.0,0.0,3.0,1.0,1,0.0,Calf injury - Expected back 12 Dec
 365,Ramsay,Liverpool,LIV,DEF,4.0,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Has joined St Mirren on loan for the rest of the season
 363,Leoni,Liverpool,LIV,DEF,3.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Expected back 12 Dec
 360,Bradley,Liverpool,LIV,DEF,4.9,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Knee injury - Expected back 12 Dec
+380,Ekitiké,Liverpool,LIV,FWD,7.4,0.0,0,0.0,0.0,3.0,1.0,1,0.0,Achilles injury - Unknown return date
 99,Milambo,Brentford,BRE,MID,5.0,0.0,0,0.0,0.0,3.0,0.0,1,0.0,Lack of match fitness - Expected back 12 Dec

@@ -187,14 +187,14 @@ player,player_name,pred
 499,Pedro Porro,2.1
 631,Mbaye,2.09
 268,King,2.09
-188,Torp,2.08
+161,Lavia,2.08
 328,Struijk,2.08
 549,Talbi,2.08
-161,Lavia,2.08
 157,Estêvão,2.07
 17,Merino,2.07
-548,Rigg,2.06
 151,Acheampong,2.06
+188,Torp,2.06
+548,Rigg,2.06
 616,Bouaddi,2.04
 28,Martinez,2.04
 78,Kroupi.Jr,2.03
@@ -233,9 +233,9 @@ player,player_name,pred
 525,Fernandes,1.75
 457,J.Murphy,1.73
 557,Tzolis,1.72
-10,White,1.71
 136,Welbeck,1.71
 584,Hamer,1.7
+10,White,1.7
 231,Keane,1.68
 260,Wilson,1.68
 203,Canvot,1.66
@@ -294,25 +294,25 @@ player,player_name,pred
 104,Onyeka,1.2
 120,Svoboda,1.2
 506,Udogie,1.16
-635,Larsson,1.15
 186,Mason-Clark,1.15
 471,Milenković,1.15
+635,Larsson,1.15
 258,Castagne,1.13
 562,Maeda,1.13
 144,Gusto,1.12
 114,Boscagli,1.12
 568,Barco,1.1
 20,Dowman,1.07
-620,Diouf,1.06
 100,Carvalho,1.06
+620,Diouf,1.06
 406,Kovačić,1.05
-46,Barkley,1.04
-419,Martinez,1.03
 364,Tsimikas,1.03
-435,Lacey,1.01
+419,Martinez,1.03
 585,Herrington,1.01
-649,Maitland-Niles,1.0
+435,Lacey,1.01
 224,Nketiah,1.0
+46,Barkley,1.0
+649,Maitland-Niles,1.0
 421,Heaven,0.99
 209,Johnson,0.98
 458,Joelinton,0.97
@@ -322,8 +322,8 @@ player,player_name,pred
 634,Fernandez-Pardo,0.94
 310,Matusiwa,0.93
 482,Hudson-Odoi,0.92
-145,Fofana,0.91
 329,Rodon,0.91
+145,Fofana,0.91
 130,Wieffer,0.9
 418,Maguire,0.88
 71,Cook,0.87
@@ -337,9 +337,9 @@ player,player_name,pred
 600,Osman,0.72
 229,Tarkowski,0.72
 493,Kalimuendo,0.69
+595,Gozo,0.66
 243,Alcaraz,0.66
 478,Netz,0.66
-595,Gozo,0.66
 327,Bijol,0.65
 164,Quenda,0.65
 646,Fofana,0.64
@@ -353,11 +353,12 @@ player,player_name,pred
 559,Bamba,0.51
 212,Hughes,0.51
 645,Mouzakitis,0.48
-576,Stroud,0.47
 612,Methalie,0.47
+576,Stroud,0.47
 303,Kipré,0.46
 668,Tutierov,0.43
 550,Jocelin.T,0.42
+367,Gakpo,0.42
 93,Schuster,0.41
 552,Brobbey,0.39
 285,McNair,0.39
@@ -385,8 +386,8 @@ player,player_name,pred
 508,Davies,0.13
 158,Gittens,0.12
 370,Chiesa,0.11
-351,Mamardashvili,0.1
 35,Bogarde,0.1
+351,Mamardashvili,0.1
 442,Pope,0.1
 648,Bahoya,0.1
 3,Meslier,0.1
@@ -423,23 +424,23 @@ player,player_name,pred
 92,Ji-soo,0.07
 63,Milosavljević,0.07
 312,Taylor,0.06
-355,Davies,0.06
 352,Woodman,0.06
+355,Davies,0.06
 361,Lucky,0.06
 382,Danns,0.06
 395,Lewis,0.06
 661,Balcombe,0.06
+660,Fredrick,0.06
 659,Miley,0.06
 673,Browne,0.06
 657,Nunes,0.06
 651,J.Angulo,0.06
 664,Salia,0.06
 663,Pivas,0.06
-660,Fredrick,0.06
 679,McDonnell,0.06
+671,Gunter,0.06
 667,Wright,0.06
 666,Thompson,0.06
-671,Gunter,0.06
 674,Kaiser,0.06
 675,Proctor,0.06
 677,Jones,0.06
@@ -478,62 +479,62 @@ player,player_name,pred
 524,Olusesi,0.06
 134,Oriola,0.06
 228,King,0.05
-621,McAidoo,0.05
-386,Bettinelli,0.05
 396,Vitor Reis,0.05
+386,Bettinelli,0.05
 577,Tomiyasu,0.05
+621,McAidoo,0.05
 629,Zetterer,0.04
-604,Cresswell,0.04
 297,Gyabi,0.04
 622,Braithwaite,0.04
+604,Cresswell,0.04
 603,Lienou,0.04
-654,Graham,0.04
 615,Di Gregorio,0.04
 676,G. Pickford,0.04
 653,Samba,0.04
+654,Graham,0.04
 625,Cairns,0.04
 669,Sharman-Lowe,0.03
 58,Forster,0.03
 169,Mheuka,0.03
 137,Tzimas,0.03
-66,Soler,0.03
 662,Nicoll-Jazuli,0.03
+66,Soler,0.03
 670,Subuloye,0.03
-348,Piroe,0.0
-342,Harrison,0.0
 343,James,0.0
+342,Harrison,0.0
 135,Yohanna,0.0
 133,Watson,0.0
+132,Howell,0.0
+140,Sánchez,0.0
 141,Jörgensen,0.0
-139,Ferguson,0.0
 639,Andrés,0.0
 65,J.Araujo,0.0
-627,Barcola,0.0
-140,Sánchez,0.0
+139,Ferguson,0.0
+150,M.Sarr,0.0
 340,Gelhardt,0.0
 341,Gnonto,0.0
 276,Lo-Tutala,0.0
 532,Ballard,0.0
 537,Seelt,0.0
 538,Hjelde,0.0
+80,Enes Ünal,0.0
 540,Masuaku,0.0
-84,Collins,0.0
 541,Meunier,0.0
-542,E.Le Fée,0.0
-517,Odobert,0.0
 514,Tel,0.0
+542,E.Le Fée,0.0
+518,P.M.Sarr,0.0
 523,Moore,0.0
 527,Richarlison,0.0
+517,Odobert,0.0
 528,Scarlett,0.0
-518,P.M.Sarr,0.0
 530,Patterson,0.0
-507,Phillips,0.0
 511,Souza,0.0
+507,Phillips,0.0
 513,Xavi,0.0
-23,Fábio Vieira,0.0
+348,Piroe,0.0
 76,Tóth.A,0.0
-80,Enes Ünal,0.0
-150,M.Sarr,0.0
+627,Barcola,0.0
+84,Collins,0.0
 89,Henry,0.0
 90,Hickey,0.0
 12,Saka,0.0
@@ -545,12 +546,10 @@ player,player_name,pred
 108,Wilson,0.0
 116,Dunk,0.0
 142,James,0.0
-143,Chalobah,0.0
 118,Igor,0.0
-132,Howell,0.0
-148,Hato,0.0
+143,Chalobah,0.0
 146,B.Badiashile,0.0
-264,Bobb,0.0
+148,Hato,0.0
 487,Dominguez,0.0
 486,McAtee,0.0
 485,Bakwa,0.0
@@ -569,36 +568,38 @@ player,player_name,pred
 24,Nelson,0.0
 235,Aznou,0.0
 234,Patterson,0.0
-546,Adingra,0.0
+23,Fábio Vieira,0.0
+544,Xhaka,0.0
+264,Bobb,0.0
 27,G.Jesus,0.0
 275,Cartwright,0.0
 240,Iroegbunam,0.0
-200,Lacroix,0.0
+191,Borges Rodrigues,0.0
 192,Andrews,0.0
 193,Wright,0.0
 196,Markelo,0.0
-197,Bassette,0.0
+200,Lacroix,0.0
 205,Sosa,0.0
 206,Chadi Riad,0.0
 208,Sarr,0.0
-191,Borges Rodrigues,0.0
-296,Akintola,0.0
 466,Neave,0.0
 463,Woltemade,0.0
 451,A.Murphy,0.0
+477,Abbott,0.0
+30,Digne,0.0
 554,Van Oevelen,0.0
+298,Destan,0.0
+296,Akintola,0.0
+174,Kitching,0.0
+18,Martinelli,0.0
+59,Dennis,0.0
+180,Woolfenden,0.0
+593,Dedić,0.0
+163,D.Essugo,0.0
 171,Dovin,0.0
 299,Burstow,0.0
-298,Destan,0.0
-18,Martinelli,0.0
-174,Kitching,0.0
-180,Woolfenden,0.0
-59,Dennis,0.0
-163,D.Essugo,0.0
-593,Dedić,0.0
 168,Marc Guiu,0.0
-30,Digne,0.0
-165,João Pedro,0.0
+546,Adingra,0.0
 547,Mundle,0.0
 55,Watkins,0.0
 248,Beto,0.0
@@ -609,12 +610,10 @@ player,player_name,pred
 262,Smith Rowe,0.0
 470,Morato,0.0
 475,Savona,0.0
-477,Abbott,0.0
+197,Bassette,0.0
 556,Targett,0.0
 561,Anselmino,0.0
 563,Morita,0.0
-544,Xhaka,0.0
-44,Bailey,0.0
 439,Šeško,0.0
 436,Collyer,0.0
 283,Jacob,0.0
@@ -629,24 +628,24 @@ player,player_name,pred
 215,Devenny,0.0
 21,Nørgaard,0.0
 578,Mudryk,0.0
-441,Obi,0.0
+165,João Pedro,0.0
+425,Fredricson,0.0
 602,Humphreys,0.0
+596,Ruggeri,0.0
 605,Yalcouyé,0.0
 607,Lynch,0.0
 181,Brau,0.0
 182,Amenda,0.0
 187,Eccles,0.0
-19,Zubimendi,0.0
+420,Yoro,0.0
 433,Ugarte,0.0
-624,Cozier-Duberry,0.0
 573,Sanchez,0.0
-425,Fredricson,0.0
 609,Shahar,0.0
+624,Cozier-Duberry,0.0
 610,De Fougerolles,0.0
 619,Palacios,0.0
-596,Ruggeri,0.0
-420,Yoro,0.0
-403,Sávio,0.0
+44,Bailey,0.0
+441,Obi,0.0
 307,Johnson,0.0
 322,Al-Hamadi,0.0
 319,Szmodics,0.0
@@ -655,26 +654,27 @@ player,player_name,pred
 311,Burns,0.0
 333,Bornauw,0.0
 326,Perri,0.0
+19,Zubimendi,0.0
 383,Elliott,0.0
-408,Phillips,0.0
+403,Sávio,0.0
 404,Reijnders,0.0
 409,Mukasa,0.0
 410,Monga,0.0
-349,Mateo Joseph,0.0
 407,Echeverri,0.0
-38,A.García,0.0
+408,Phillips,0.0
 376,Bajcetic,0.0
 373,C.Jones,0.0
 372,Mac Allister,0.0
 402,Rodrigo,0.0
 394,Alleyne,0.0
 39,Nedeljkovic,0.0
-380,Ekitiké,0.0
+349,Mateo Joseph,0.0
+38,A.García,0.0
 354,Jaros,0.0
 353,Pecsi,0.0
 371,Gravenberch,0.0
-367,Gakpo,0.0
 365,Ramsay,0.0
 363,Leoni,0.0
 360,Bradley,0.0
+380,Ekitiké,0.0
 99,Milambo,0.0
