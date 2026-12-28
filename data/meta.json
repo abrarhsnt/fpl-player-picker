@@ -1,1 +1,1 @@
-{"mae": 1.141, "baseline_mae": 1.208, "rmse": 2.141, "baseline_rmse": 2.352, "mae_reg": 2.308, "baseline_mae_reg": 2.688, "rank_corr_reg": 0.247, "baseline_rank_corr_reg": 0.14, "last_gw": 16, "next_gw": 18, "updated": "2026-12-27 12:59 UTC"}
+{"mae": 1.136, "baseline_mae": 1.172, "rmse": 2.114, "baseline_rmse": 2.312, "mae_reg": 2.311, "baseline_mae_reg": 2.592, "rank_corr_reg": 0.25, "baseline_rank_corr_reg": 0.168, "last_gw": 17, "next_gw": 18, "updated": "2026-12-28 16:13 UTC"}
